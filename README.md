@@ -16,6 +16,7 @@ Full-stack and application developer focused on scalable applications, backend e
 [![GitHub](https://img.shields.io/badge/GitHub-121011?logo=github&logoColor=white)](https://github.com/Ratnesh5)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=ratjhavar05@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?logo=vercel&logoColor=white)](https://ratnesh-portfolio-ivory.vercel.app)
+[![Codeforces](https://img.shields.io/badge/Codeforces-445F9D?logo=codeforces&logoColor=white)](https://codeforces.com/profile/Ratnesh_05)
 
 # 💻 Tech Stack:
 
